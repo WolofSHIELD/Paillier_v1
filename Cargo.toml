@@ -8,19 +8,19 @@ edition = "2021"
 # ---------------------------------------------------------------------------
 
 # Binaire principal (menu interactif + métriques)
-[[bin]]
-name = "paillier_crypto"
-path = "src/main.rs"
+#[[bin]]
+#name = "paillier_crypto"
+#path = "src/main.rs"
 
 # Serveur PSI — tiers de confiance neutre
-[[bin]]
-name = "server"
-path = "src/bin/server.rs"
+#[[bin]]
+#name = "server"
+#path = "src/bin/server.rs"
 
 # Client PSI — BD1 ou BD2
-[[bin]]
-name = "client"
-path = "src/bin/client.rs"
+#[[bin]]
+#name = "client"
+#path = "src/bin/client.rs"
 
 # ---------------------------------------------------------------------------
 # Dépendances

@@ -1,8 +1,8 @@
 // Déclaration des modules
 pub mod crypto_error;
 pub mod paillier;
-pub mod exactmatch;       // ← décommenté : module PSI ExactMatch
-pub mod net_protocol;     // ← ajouté    : sérialisation + BandwidthMeter tunnel socket
+pub mod exactmatch;       
+pub mod net_protocol;    
 pub mod fiore_catalano;
 pub mod key_management;
 pub mod paillier_kea;
